@@ -29,6 +29,7 @@ This file is a plain-language summary for convenience. The binding terms are in
 | Share the source code, if you were given access to contribute | ❌ No — §5.1 |
 | Publish a build made from the source code | ❌ No |
 | Reuse its code in another project | ❌ No |
+| Write a mod that uses Festive Skies' API (`io.github.thefricadelle.festiveskies.api`), compiling against the official file without shipping it; the code samples of the official API documentation may be copied into that mod | ✅ Yes — §3(d) |
 | Sell it, rent it, or bundle it with a paid product | ❌ No |
 | Claim you wrote it, or remove the copyright notices | ❌ No |
 | Use the name, mod id, or logo for another project, or to imply endorsement | ❌ No |
@@ -73,7 +74,7 @@ Festive Skies builds against, but does not include or redistribute, the followin
 |-----------|------|-----------|
 | Minecraft (Mojang Studios) | The game the mod runs in | Minecraft EULA |
 | NeoForge | Mod loader the mod is built for | LGPL-2.1 |
-| GeckoLib 4.x | Required dependency: sleigh, reindeer and gift models and animations | MIT |
+| GeckoLib 4.x | Required dependency: models and animations of the sleigh, reindeer, gifts, bosses and their props | MIT |
 | JUnit 5 | Unit tests, at build time only | EPL-2.0 |
 | NeoForge MDK | Origin of the build scaffolding, not part of the jar | MIT |
 
@@ -126,6 +127,7 @@ LICENSE prévaut.
 | Partager le code source, si l'on vous y a donné accès pour contribuer | ❌ Non — §5.1 |
 | Publier un build issu du code source | ❌ Non |
 | Réutiliser son code dans un autre projet | ❌ Non |
+| Écrire un mod qui utilise l'API de Festive Skies (`io.github.thefricadelle.festiveskies.api`), en compilant contre le fichier officiel sans le distribuer ; les exemples de code de la documentation officielle de l'API peuvent être copiés dans ce mod | ✅ Oui — §3(d) |
 | Le vendre, le louer, ou le lier à un produit payant | ❌ Non |
 | Prétendre l'avoir écrit, ou retirer les mentions de copyright | ❌ Non |
 | Utiliser le nom, le mod id ou le logo pour un autre projet, ou pour suggérer une caution | ❌ Non |
@@ -173,7 +175,7 @@ Festive Skies compile contre les composants suivants, sans les inclure ni les re
 |-----------|------|---------|
 | Minecraft (Mojang Studios) | Le jeu dans lequel le mod tourne | CLUF de Minecraft |
 | NeoForge | Chargeur de mods visé | LGPL-2.1 |
-| GeckoLib 4.x | Dépendance obligatoire : modèles et animations du traîneau, des rennes et des cadeaux | MIT |
+| GeckoLib 4.x | Dépendance obligatoire : modèles et animations du traîneau, des rennes, des cadeaux, des boss et de leurs accessoires | MIT |
 | JUnit 5 | Tests unitaires, à la compilation uniquement | EPL-2.0 |
 | MDK de NeoForge | Origine du squelette de construction, absent du jar | MIT |
 

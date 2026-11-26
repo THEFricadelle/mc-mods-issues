@@ -1,6 +1,6 @@
 Festive Skies — Proprietary License (All Rights Reserved)
 SPDX-License-Identifier: LicenseRef-Festive-Skies-ARR
-License version: 3.0 — 2026-11-06
+License version: 3.1 — 2026-11-26
 
 Copyright (C) 2026 THEFricadelle. All rights reserved.
 
@@ -128,7 +128,13 @@ Except with the Author's prior written permission, You may NOT:
       itself, or bundle it with a paid product;
 
   (d) create, distribute, or publish derivative works, forks, or modified
-      versions of the Mod or its source;
+      versions of the Mod or its source. Compiling another mod against the
+      unmodified Official Build without redistributing it, and calling the
+      Mod's public package io.github.thefricadelle.festiveskies.api from that
+      mod, is permitted and does not by itself make that mod a derivative
+      work; it grants no right to bundle, re-upload, or modify the Mod.
+      Code samples published by the Author in the Mod's official API
+      documentation may be copied and adapted in such a mod;
 
   (e) remove, alter, or obscure any copyright, authorship, or license notice,
       including the SPDX headers at the top of source files;
