@@ -1,5 +1,5 @@
 # Posts issue events (opened, reopened, closed) and new comments to Discord
-# with a mention, so it pings. Comments by the repository owner are skipped.
+# with a mention, so it pings.
 # Author: THEFricadelle
 #
 # Required repository secrets (Settings > Secrets and variables > Actions):
@@ -21,9 +21,6 @@ permissions: {}
 
 jobs:
   notify:
-    if: >-
-      github.event_name != 'issue_comment' ||
-      github.event.comment.user.login != github.repository_owner
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
