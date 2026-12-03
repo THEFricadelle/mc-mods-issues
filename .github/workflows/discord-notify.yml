@@ -1,4 +1,4 @@
-# Posts every repository event to Discord with a mention, so it pings.
+# Posts issue events (opened, reopened, closed) to Discord with a mention, so it pings.
 # Author: THEFricadelle
 #
 # Required repository secrets (Settings > Secrets and variables > Actions):
@@ -11,27 +11,8 @@
 name: Discord notify
 
 on:
-  push:
-  create:
-  delete:
-  fork:
-  watch:
-  public:
-  release:
-  gollum:
-  label:
-  milestone:
   issues:
-  issue_comment:
-  discussion:
-  discussion_comment:
-  branch_protection_rule:
-  pull_request_target:
-    types: [opened, edited, closed, reopened, synchronize, ready_for_review,
-            converted_to_draft, assigned, unassigned, labeled, unlabeled,
-            review_requested]
-  pull_request_review:
-  pull_request_review_comment:
+    types: [opened, reopened, closed]
 
 permissions: {}
 
