@@ -19,7 +19,7 @@ Including a mod in a modpack that downloads it from CurseForge or Modrinth needs
 
 ## Mods
 
-All mods target NeoForge for Minecraft 1.21.1.
+All mods target NeoForge for Minecraft 1.21.1. CustomPerm also has a build for Minecraft 26.3.
 
 | Mod | Modrinth | CurseForge |
 |---|---|---|
