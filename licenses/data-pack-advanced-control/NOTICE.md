@@ -13,12 +13,12 @@ This file is a plain-language summary for convenience. The binding terms are in
 
 | Action | Allowed? |
 |--------|----------|
-| Download the official build from CurseForge | ✅ Yes |
+| Download the official build from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/data-pack-advanced-control) | ✅ Yes |
 | Run it on Minecraft server(s) or client(s) you own or operate, for any number of players, including monetized servers | ✅ Yes — as long as the mod itself isn't sold or paywalled |
 | Report bugs, open issues | ✅ Yes |
 | Be credited for a merged contribution, by name and by what you contributed | ✅ Yes — [CONTRIBUTORS.md](CONTRIBUTORS.md), §5.3(a) |
 | Redistribute it, relicense it, or publish a fork **because you contributed** | ❌ No — §5.2, a merged PR enlarges nothing |
-| Include it in a CurseForge modpack that **references** the official unmodified file | ✅ Yes, no need to ask |
+| Include it in a modpack that **references** the official unmodified file on CurseForge | ✅ Yes, no need to ask |
 | Send the official file to players joining **your own** server (launcher / host auto-sync) | ✅ Yes — see §2.2 |
 | Mention it factually: "my pack includes Data Pack Advanced Control", tutorials, reviews | ✅ Yes |
 | Bundle the .jar in an exported / offline modpack | ❌ Written permission required |
@@ -67,7 +67,7 @@ anyone else (§5.2). See §1 of the [LICENSE](LICENSE).
 
 ## Third-party components
 
-Data Pack Advanced Control builds against, but does not include or redistribute, the following:
+Data Pack Advanced Control includes or builds against the following components; bundled ones are redistributed under their own licenses (LICENSE §12):
 
 | Component | Role | Licensing |
 |---|---|---|
@@ -76,7 +76,7 @@ Data Pack Advanced Control builds against, but does not include or redistribute,
 | [MixinExtras](https://github.com/LlamaLad7/MixinExtras) | Mixin helper library, shipped with NeoForge | Provided by the end user's NeoForge installation, under its own license |
 | [JUnit](https://junit.org/) | Unit tests of the build only | Never distributed with the mod |
 
-These are compile-time or runtime dependencies resolved on the user's side. No third-party code is bundled into the artifact.
+Minecraft, NeoForge and MixinExtras are resolved on the user's side and are not bundled; JUnit is used by the tests of the build only and is never distributed. The only third-party files bundled into the artifact are the fonts listed below, each under the SIL Open Font License 1.1 (LICENSE §12).
 
 ### Bundled third-party components
 
@@ -87,8 +87,8 @@ under its own license.
 
 | Component | Where in the jar | Licensing |
 |---|---|---|
-| Chakra Petch font (SemiBold, Bold), by The Chakra Petch Project Authors | `assets/datapackadvancedcontrol/ui_fonts/chakra_petch_semibold.ttf`, `chakra_petch_bold.ttf`; labels and titles of the panel | SIL Open Font License 1.1, full text in `assets/datapackadvancedcontrol/ui_fonts/ofl_chakra_petch.txt`; source: https://github.com/m4rc1e/Chakra-Petch |
-| JetBrains Mono font (Regular), by The JetBrains Mono Project Authors | `assets/datapackadvancedcontrol/ui_fonts/jetbrains_mono_regular.ttf`; code shown by the panel | SIL Open Font License 1.1, full text in `assets/datapackadvancedcontrol/ui_fonts/ofl_jetbrains_mono.txt`; source: https://github.com/JetBrains/JetBrainsMono |
+| Chakra Petch font 1.000 (SemiBold, Bold), by The Chakra Petch Project Authors | `assets/datapackadvancedcontrol/ui_fonts/chakra_petch_semibold.ttf`, `chakra_petch_bold.ttf`; labels and titles of the panel | SIL Open Font License 1.1, full text in `assets/datapackadvancedcontrol/ui_fonts/ofl_chakra_petch.txt`; source: https://github.com/m4rc1e/Chakra-Petch |
+| JetBrains Mono font 2.305 (Regular), by The JetBrains Mono Project Authors | `assets/datapackadvancedcontrol/ui_fonts/jetbrains_mono_regular.ttf`; code shown by the panel | SIL Open Font License 1.1, full text in `assets/datapackadvancedcontrol/ui_fonts/ofl_jetbrains_mono.txt`; source: https://github.com/JetBrains/JetBrainsMono |
 
 ## Requesting permission
 
@@ -121,12 +121,12 @@ LICENSE prévaut.
 
 | Action | Autorisé ? |
 |--------|-----------|
-| Télécharger le build officiel depuis CurseForge | ✅ Oui |
+| Télécharger le build officiel depuis [CurseForge](https://www.curseforge.com/minecraft/mc-mods/data-pack-advanced-control) | ✅ Oui |
 | L'exécuter sur le(s) serveur(s) ou client(s) Minecraft que vous possédez ou opérez, quel que soit le nombre de joueurs, serveurs monétisés compris | ✅ Oui — tant que le mod lui-même n'est ni vendu ni derrière un paywall |
 | Signaler des bugs, ouvrir des issues | ✅ Oui |
 | Être crédité pour une contribution fusionnée, par nom et par ce que vous avez apporté | ✅ Oui — [CONTRIBUTORS.md](CONTRIBUTORS.md), §5.3(a) |
 | Le redistribuer, le relicencier ou publier un fork **au motif que vous avez contribué** | ❌ Non — §5.2, une PR fusionnée n'élargit rien |
-| L'inclure dans un modpack CurseForge qui **référence** le fichier officiel non modifié | ✅ Oui, sans demander |
+| L'inclure dans un modpack qui **référence** le fichier officiel non modifié sur CurseForge | ✅ Oui, sans demander |
 | Transmettre le fichier officiel aux joueurs rejoignant **votre propre** serveur (auto-sync launcher / hébergeur) | ✅ Oui — voir §2.2 |
 | Le mentionner factuellement : « mon pack inclut Data Pack Advanced Control », tutoriels, tests | ✅ Oui |
 | Empaqueter le .jar dans un modpack exporté / hors-ligne | ❌ Autorisation écrite requise |
@@ -178,7 +178,7 @@ mêmes conditions que n'importe qui d'autre (§5.2). Voir §1 de la
 
 ## Composants tiers
 
-Data Pack Advanced Control compile contre les composants suivants, sans les inclure ni les redistribuer :
+Data Pack Advanced Control inclut ou compile contre les composants suivants ; ceux qui sont inclus sont redistribués sous leur propre licence (§12 de la LICENSE) :
 
 | Composant | Rôle | Licence |
 |---|---|---|
@@ -187,7 +187,7 @@ Data Pack Advanced Control compile contre les composants suivants, sans les incl
 | [MixinExtras](https://github.com/LlamaLad7/MixinExtras) | Bibliothèque d'aide aux mixins, fournie avec NeoForge | Fournie par l'installation NeoForge de l'utilisateur final, sous sa propre licence |
 | [JUnit](https://junit.org/) | Tests unitaires de la compilation seulement | Jamais distribué avec le mod |
 
-Ce sont des dépendances de compilation ou d'exécution résolues côté utilisateur. Aucun code tiers n'est embarqué dans l'artefact.
+Minecraft, NeoForge et MixinExtras sont résolus côté utilisateur et ne sont pas embarqués ; JUnit ne sert qu'aux tests de la compilation et n'est jamais distribué. Les seuls fichiers tiers embarqués dans l'artefact sont les polices listées ci-dessous, chacune sous la SIL Open Font License 1.1 (§12 de la LICENSE).
 
 ### Composants tiers embarqués
 
@@ -198,8 +198,8 @@ relèvent pas de la LICENSE du mod : chacune reste sous sa propre licence.
 
 | Composant | Emplacement dans le jar | Licence |
 |---|---|---|
-| Police Chakra Petch (SemiBold, Bold), par The Chakra Petch Project Authors | `assets/datapackadvancedcontrol/ui_fonts/chakra_petch_semibold.ttf`, `chakra_petch_bold.ttf` ; libellés et titres du panel | SIL Open Font License 1.1, texte complet dans `assets/datapackadvancedcontrol/ui_fonts/ofl_chakra_petch.txt` ; source : https://github.com/m4rc1e/Chakra-Petch |
-| Police JetBrains Mono (Regular), par The JetBrains Mono Project Authors | `assets/datapackadvancedcontrol/ui_fonts/jetbrains_mono_regular.ttf` ; code affiché par le panel | SIL Open Font License 1.1, texte complet dans `assets/datapackadvancedcontrol/ui_fonts/ofl_jetbrains_mono.txt` ; source : https://github.com/JetBrains/JetBrainsMono |
+| Police Chakra Petch 1.000 (SemiBold, Bold), par The Chakra Petch Project Authors | `assets/datapackadvancedcontrol/ui_fonts/chakra_petch_semibold.ttf`, `chakra_petch_bold.ttf` ; libellés et titres du panel | SIL Open Font License 1.1, texte complet dans `assets/datapackadvancedcontrol/ui_fonts/ofl_chakra_petch.txt` ; source : https://github.com/m4rc1e/Chakra-Petch |
+| Police JetBrains Mono 2.305 (Regular), par The JetBrains Mono Project Authors | `assets/datapackadvancedcontrol/ui_fonts/jetbrains_mono_regular.ttf` ; code affiché par le panel | SIL Open Font License 1.1, texte complet dans `assets/datapackadvancedcontrol/ui_fonts/ofl_jetbrains_mono.txt` ; source : https://github.com/JetBrains/JetBrainsMono |
 
 ## Demander une autorisation
 

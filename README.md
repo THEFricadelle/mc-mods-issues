@@ -33,7 +33,7 @@ All mods target NeoForge for Minecraft 1.21.1. CustomPerm also has a build for M
 | Creative Admin | [link](https://modrinth.com/mod/creative-admin) | [link](https://www.curseforge.com/minecraft/mc-mods/creative-admin) |
 | Drop the Beam | [link](https://modrinth.com/mod/drop-the-beam) | [link](https://www.curseforge.com/minecraft/mc-mods/drop-the-beam) |
 | Festive Skies | [link](https://modrinth.com/mod/festive-skies) | [link](https://www.curseforge.com/minecraft/mc-mods/festive-skies) |
-| Data Pack Advanced Control | - | - |
+| Data Pack Advanced Control | - | [link](https://www.curseforge.com/minecraft/mc-mods/data-pack-advanced-control) |
 
 ## License
 

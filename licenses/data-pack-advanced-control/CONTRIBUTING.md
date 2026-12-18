@@ -55,8 +55,8 @@ By submitting a pull request, patch, or code suggestion, you agree that:
 Section 5.3 of the LICENSE gives every contributor two things:
 
 - **Credit** in [CONTRIBUTORS.md](CONTRIBUTORS.md), under the name or handle you
-  chose and naming what you actually contributed, never withdrawn later for any
-  reason. Ask via the issue tracker for a different name, no contact address, or
+  chose and naming what you actually contributed, never withdrawn because the
+  license is later terminated. Ask via the issue tracker for a different name, no contact address, or
   no listing at all.
 - **The modpack permission**, confirmed explicitly: you may ship
   Data Pack Advanced Control in a modpack you publish — Official Channel reference,
@@ -95,6 +95,7 @@ issue describing the problem instead. That is just as useful.
    ```bash
    ./gradlew build
    ./gradlew runGameTestServer
+   python tools/test_all.py
    ```
    Everything must pass. A PR that does not build will not be reviewed.
 6. **Commit** with a conventional message: `fix: short description of the fix`.
@@ -205,7 +206,7 @@ contributeur :
 
 - **Le crédit** dans [CONTRIBUTORS.md](CONTRIBUTORS.md), sous le nom ou le
   pseudonyme que vous avez choisi et en nommant ce que vous avez réellement
-  apporté, jamais retiré ultérieurement. Demandez via le tracker d'issues un
+  apporté, jamais retiré du fait d'une résiliation ultérieure de la licence. Demandez via le tracker d'issues un
   autre nom, aucune adresse de contact, ou aucune mention du tout.
 - **La permission modpack**, confirmée explicitement : vous pouvez diffuser
   Data Pack Advanced Control dans un modpack que vous publiez — canal officiel référencé,
@@ -244,6 +245,7 @@ ouvrez plutôt une issue décrivant le problème. C'est tout aussi utile.
    ```bash
    ./gradlew build
    ./gradlew runGameTestServer
+   python tools/test_all.py
    ```
    Tout doit passer. Une PR qui ne compile pas ne sera pas relue.
 6. **Committez** avec un message conventionnel : `fix: short description of the fix`.
@@ -284,7 +286,7 @@ Ne collez jamais de jetons, de mots de passe ni de données personnelles (adress
 
 ## Contact
 
-Pour toute demande de redistribution, d'autorisation modpack au-delà de ce que la LICENSE permet déjà, ou tout autre
+Pour toute demande de redistribution, d'autorisation modpack au-delà de la Section 3(b), d'offres d'hébergement commercial, ou tout autre
 point non couvert ici, passez par le tracker d'issues officiel :
 
   https://github.com/THEFricadelle/mc-mods-issues/issues/new?template=permission-request.yml
