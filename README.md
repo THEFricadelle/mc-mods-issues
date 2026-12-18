@@ -19,7 +19,11 @@ Including a mod in a modpack that downloads it from CurseForge or Modrinth needs
 
 ## Mods
 
-All mods target NeoForge for Minecraft 1.21.1. CustomPerm also has a build for Minecraft 26.3.
+All mods target NeoForge for Minecraft 1.21.1. CustomPerm also has a build for Minecraft 26.3. Festive Skies is available for:
+
+- NeoForge: 1.21.1, 26.1.2, 26.3
+- Fabric: 1.20.1, 1.21.1, 26.1.2, 26.2, 26.3
+- Forge: 1.20.1, 1.21.1, 26.1.2
 
 | Mod | Modrinth | CurseForge |
 |---|---|---|
