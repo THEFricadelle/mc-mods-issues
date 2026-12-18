@@ -38,3 +38,7 @@ All mods target NeoForge for Minecraft 1.21.1. CustomPerm also has a build for M
 ## License
 
 All mods are licensed All Rights Reserved. Their source code is not part of this repository.
+
+License texts:
+
+- Data Pack Advanced Control: [LICENSE](licenses/data-pack-advanced-control/LICENSE), [NOTICE](licenses/data-pack-advanced-control/NOTICE.md)
