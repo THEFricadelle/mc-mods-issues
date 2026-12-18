@@ -14,6 +14,7 @@ body:
         - Creative Admin
         - Drop the Beam
         - Festive Skies
+        - Data Pack Advanced Control
     validations:
       required: true
 

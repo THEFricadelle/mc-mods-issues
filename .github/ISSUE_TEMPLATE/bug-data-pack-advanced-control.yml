@@ -1,0 +1,151 @@
+name: "Bug: Data Pack Advanced Control"
+description: "Report a bug in Data Pack Advanced Control"
+title: "[Data Pack Advanced Control] "
+labels: ["bug", "mod: Data Pack Advanced Control"]
+body:
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mc-version
+    attributes:
+      label: Minecraft version
+      options:
+        - "1.21.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader
+      options:
+        - NeoForge
+    validations:
+      required: true
+
+  - type: input
+    id: loader-version
+    attributes:
+      label: Loader version
+      description: The mod needs NeoForge 21.1.227 or later.
+      placeholder: "21.1.227"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is affected
+      multiple: true
+      options:
+        - Admin panel
+        - File editor
+        - Drag and drop of files or packs
+        - Variables and values
+        - Licenses of packs
+        - Reload
+        - Presets
+        - Conflicts
+        - Observation mode
+        - Console commands (/dpac)
+        - Permissions (with or without a permission manager)
+        - A player without the mod
+        - Crash
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: setup
+    attributes:
+      label: Where it happens
+      options:
+        - Dedicated server
+        - Singleplayer
+    validations:
+      required: true
+
+  - type: input
+    id: permission-manager
+    attributes:
+      label: Permission manager
+      description: The permission manager and its version (LuckPerms for example), or "none".
+      placeholder: "none"
+
+  - type: input
+    id: packs
+    attributes:
+      label: Data packs involved
+      description: Their ids as `/dpac list` prints them, and their state (active, inactive, waiting for a restart).
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: What happens, and what should happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: input
+    id: logs
+    attributes:
+      label: Log or crash report
+      description: Upload the server's `logs/latest.log` (or the crash report) to https://mclo.gs and paste the link here. For a problem in the panel or the editor, add the client's `logs/latest.log` too.
+    validations:
+      required: true
+
+  - type: textarea
+    id: journal
+    attributes:
+      label: Journal lines and server config
+      description: For an action of the panel or of `/dpac`, paste its lines from `<world>/datapackadvancedcontrol/journal.log`. Add `config/datapackadvancedcontrol-server.toml` if you changed it. Never paste tokens, passwords or personal data.
+      render: text
+
+  - type: dropdown
+    id: ui-fallback
+    attributes:
+      label: Panel drawing fallback
+      description: For a drawing problem in the panel, say whether the client was started with `-Ddatapackadvancedcontrol.ui.fallback=true`.
+      options:
+        - Not a drawing problem
+        - "No"
+        - "Yes"
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or video
+      description: For anything visual, drop an image or a short clip here.
+
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other installed mods
+      description: List of mods, or a link to the modpack.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked that this bug has not already been reported.
+          required: true
+        - label: I am using the latest version of the mod.
+          required: true
