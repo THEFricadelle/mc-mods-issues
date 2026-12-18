@@ -18,7 +18,7 @@ This file is a plain-language summary for convenience. The binding terms are in
 | Report bugs, open issues | ✅ Yes |
 | Be credited for a merged contribution, by name and by what you contributed | ✅ Yes — [CONTRIBUTORS.md](CONTRIBUTORS.md), §5.3(a) |
 | Redistribute it, relicense it, or publish a fork **because you contributed** | ❌ No — §5.2, a merged PR enlarges nothing |
-| Include it in a CurseForge / Modrinth modpack that **references** the official unmodified file | ✅ Yes, no need to ask |
+| Include it in a CurseForge modpack that **references** the official unmodified file | ✅ Yes, no need to ask |
 | Send the official file to players joining **your own** server (launcher / host auto-sync) | ✅ Yes — see §2.2 |
 | Mention it factually: "my pack includes Data Pack Advanced Control", tutorials, reviews | ✅ Yes |
 | Bundle the .jar in an exported / offline modpack | ❌ Written permission required |
@@ -126,7 +126,7 @@ LICENSE prévaut.
 | Signaler des bugs, ouvrir des issues | ✅ Oui |
 | Être crédité pour une contribution fusionnée, par nom et par ce que vous avez apporté | ✅ Oui — [CONTRIBUTORS.md](CONTRIBUTORS.md), §5.3(a) |
 | Le redistribuer, le relicencier ou publier un fork **au motif que vous avez contribué** | ❌ Non — §5.2, une PR fusionnée n'élargit rien |
-| L'inclure dans un modpack CurseForge / Modrinth qui **référence** le fichier officiel non modifié | ✅ Oui, sans demander |
+| L'inclure dans un modpack CurseForge qui **référence** le fichier officiel non modifié | ✅ Oui, sans demander |
 | Transmettre le fichier officiel aux joueurs rejoignant **votre propre** serveur (auto-sync launcher / hébergeur) | ✅ Oui — voir §2.2 |
 | Le mentionner factuellement : « mon pack inclut Data Pack Advanced Control », tutoriels, tests | ✅ Oui |
 | Empaqueter le .jar dans un modpack exporté / hors-ligne | ❌ Autorisation écrite requise |
